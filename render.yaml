@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mishra-wedding-gift
+    runtime: static
+    buildCommand: echo "no build needed"
+    staticPublishPath: .
